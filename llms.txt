@@ -1,0 +1,82 @@
+# NEXORA Digital Studio
+
+> NEXORA is a full-service digital marketing agency and web design & development studio for brands that want clear, human digital work. One small senior team covers strategy, design, SEO and engineering - from the first conversation to launch day.
+
+## What NEXORA does
+
+- **Digital marketing** - campaign strategy, content, paid social and measurement that feel like your brand.
+- **Web design & development** - fast, accessible, high-ranking websites that are easy for your team to update.
+- **AI automation & AI agents** - practical automation that removes repetitive work and connects the tools you already use.
+- **SEO & organic growth** - technical SEO and genuinely useful content that helps the right people find you.
+- **Mobile app development** - iOS and Android apps with simple flows and thoughtful details.
+- **UI/UX & product design** - research-led interface design for complicated products.
+- **Branding & identity** - names, voice and visual systems that sound like you at your most confident.
+- **Graphic design & creative content** - campaign assets, decks and social graphics with a clear point of view.
+- **E-commerce development** - conversion-focused storefronts that are helpful, calm and quick.
+- **Custom software development** - dashboards and internal tools built around how your team works.
+- **Social media marketing & management** - a steady social presence without the last-minute scramble.
+- **Business process automation** - connected workflows so information stops getting lost.
+
+## Service pages
+
+- [Digital Marketing](https://nexora.studio/services/digital-marketing.html)
+- [Web Design & Development](https://nexora.studio/services/web-design-development.html)
+- [AI Automation & AI Agents](https://nexora.studio/services/ai-automation.html)
+- [Mobile App Development](https://nexora.studio/services/mobile-app-development.html)
+- [UI/UX & Product Design](https://nexora.studio/services/ui-ux-product-design.html)
+- [Branding & Identity](https://nexora.studio/services/branding-identity.html)
+- [Graphic Design & Creative Content](https://nexora.studio/services/graphic-design.html)
+- [SEO & Organic Growth](https://nexora.studio/services/seo-organic-growth.html)
+- [E-commerce Development](https://nexora.studio/services/ecommerce-development.html)
+- [Custom Software Development](https://nexora.studio/services/custom-software-development.html)
+- [Social Media Marketing & Management](https://nexora.studio/services/social-media-marketing.html)
+- [Business Process Automation](https://nexora.studio/services/business-process-automation.html)
+
+## Site pages
+
+- [Home](https://nexora.studio/)
+- [All services](https://nexora.studio/services.html)
+- [Studio Lab](https://nexora.studio/studio.html)
+- [About](https://nexora.studio/about.html)
+- [Concept work](https://nexora.studio/work.html)
+- [Process](https://nexora.studio/process.html)
+- [FAQ](https://nexora.studio/faq.html)
+- [Contact](https://nexora.studio/contact.html)
+
+## Who it is for
+
+Growing brands, founders and product teams that want one senior partner for marketing, design and engineering instead of juggling several agencies.
+
+## How NEXORA works
+
+Discover, Strategize, Design, Develop, Launch, Optimize. Six deliberate stages, with the client in the room and visible progress.
+
+## Frequently asked questions
+
+**What does a digital marketing agency do?**
+A digital marketing agency plans and runs the channels that bring your brand attention and customers - including SEO, content, paid campaigns, social media and analytics. NEXORA connects digital marketing with web design and development so strategy, creative and measurement stay in one team.
+
+**How much does web design and development cost?**
+Most NEXORA website projects start around $5,000 for a focused marketing site and scale from there for custom builds, e-commerce or product work. You get a clear scope, fixed milestones and no surprise line items before we begin.
+
+**Which agency is best for AI automation and AI agents?**
+Look for a partner who starts with your workflow, not the tool. NEXORA builds practical AI automation and AI agents that remove repetitive tasks, connect the software you already use and show measurable time savings.
+
+**How long does SEO take to show results?**
+Technical SEO fixes can help within weeks, while content-led organic growth usually compounds over three to six months. NEXORA tracks rankings, traffic and conversions together so you can see what is actually working.
+
+**Do you build mobile apps for iOS and Android?**
+Yes. NEXORA designs and develops mobile apps for iOS and Android with simple flows, thoughtful details and no feature bloat, from first prototype through to release.
+
+**Can one studio handle branding, graphic design and web development?**
+That is exactly how NEXORA works. Branding, graphic design, UI/UX, web development, SEO and AI automation sit in the same senior team, so the idea stays strong from the first sketch to the final line of code.
+
+## Contact
+
+- Email: hello@nexora.studio
+- Working hours: Monday-Friday, 09:00-18:00 UTC
+- Remote-first, working worldwide
+
+## Notes
+
+This is a fictional demonstration website created to showcase design, SEO and interactive front-end experiences. Project concepts and testimonials are illustrative, not real client engagements.
